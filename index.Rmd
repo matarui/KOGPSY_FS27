@@ -1,9 +1,9 @@
 ---
 title: "KOGPSY II"
 description: |
-  Welcome to the website for *Kognitionspsychologie II* FS26 ([23263-02](https://vorlesungsverzeichnis.unibas.ch/de/vorlesungsverzeichnis?id=297601))
+  Welcome to the website for *Kognitionspsychologie II* FS27 ([23263-02](https://vorlesungsverzeichnis.unibas.ch/de/vorlesungsverzeichnis?id=305187))
   
-  Instructors: [Loreen Tisdall](https://loreentisdall.github.io), [Max Theisen](https://psychologie.unibas.ch/de/personen/maximilian-theisen/), [Rui Mata](https://psychologie.unibas.ch/de/personen/rui-mata/about-me/), University of Basel
+  Instructors: [Loreen Tisdall](https://loreentisdall.github.io), [Max Theisen](https://psychologie.unibas.ch/de/personen/maximilian-theisen/), [Reto Odermatt](https://sites.google.com/site/retodermatt/home), [Rui Mata](https://psychologie.unibas.ch/de/personen/rui-mata/about-me/), University of Basel
   
   **Last updated:** `r format(Sys.time(), "%a %b %d %X %Y")`
   
@@ -27,25 +27,25 @@ knitr::opts_chunk$set(echo = FALSE)
 
 Sessions take place Tuesdays, 10.15-11.45, Biozentrum, Maurice E. Müller Saal U1.111. 
 
-Please note that the **Exam** takes place on 03.06.2026, from	08.00 to 10.00, at the DSBG Neubau, Sporthalle 1. The **Repeat Exam** is scheduled for 20.07.2026, from	10.00 to 12.00, at the Vesalianum, Grosser Hörsaal (EO.16).
+Please note that the **Exam** takes place 08.06.2026, from	08.00 to 10.00, at the DSBG Neubau, Sporthalle 1. The **Repeat Exam** is scheduled for 26.07.2026, from	10.00 to 12.00, at the Kollegienhaus, Hörsaal 102.
 
 ::: l-body
 | # | Date     | Topic                         | Slides | Instructor |
 |---| ---------|-------------------------------|--------| ------- |
-| 1 | 17.02.2026 | Emotion: What is an emotion? | [pdf](presentations/KOGPSYII_session1.pdf) | Mata |
-| 2 | 03.03.2026 | Emotion: What is an emotion? (continued) | [pdf](presentations/KOGPSYII_session2.pdf)  | Mata |
-| 3 | 10.03.2026 | Emotion: Neural bases | [pdf](presentations/KOGPSYII_session3.pdf)  | Tisdall |
-| 4 | 17.03.2026 | Emotion: Regulation | [pdf](presentations/KOGPSYII_session4.pdf)  | Mata |
-| 5 | 24.03.2026 | Emotion: Well-being | [pdf](presentations/KOGPSYII_session5.pdf)  | Mata |
-| 6 | 31.03.2026 | Motivation: What is motivation? | [pdf](presentations/KOGPSYII_session6.pdf) | Mata |
-| 7 | 07.04.2026 | Motivation: Extrinsic vs intrinsic motivation | [pdf](presentations/KOGPSYII_session7.pdf)  | Mata |
-| 8 | 14.04.2026 | Motivation: Neural bases | [pdf](presentations/KOGPSYII_session8.pdf)  | Tisdall |
-| 9 | 28.04.2026 | Motivation: Cooperation | [pdf](presentations/KOGPSYII_session9.pdf)   | Theisen |
-| 10 | 05.05.2026 | Motivation: Morality  | [pdf](presentations/KOGPSYII_session10.pdf) | Theisen |
-| 11 | 12.05.2026 | Applications | [pdf](presentations/KOGPSYII_session11.pdf) | Mata |
-| 12 | 19.05.2026 | Wrap-up and Q&A | [pdf](presentations/KOGPSYII_session12.pdf) | Mata |
-| 13 | 03.06.2026 | Exam (DSBG Neubau) |  |  |
-| 14 | 20.07.2026 | Repeat Exam (Vesalianum)|  |  |
+| 1 | 23.02.2027 | Emotion: What is an emotion? | [pdf](index.html) | Mata |
+| 2 | 02.03.2027 | Emotion: What is an emotion? (continued) | [pdf](index.html)  | Mata |
+| 3 | 09.03.2027 | Emotion: Neural bases | [pdf](index.html)  | Tisdall |
+| 4 | 16.03.2027 | Emotion: Regulation | [pdf](index.html)  | Mata |
+| 5 | 23.03.2027 | Emotion: Well-being | [pdf](index.html)  | Odermatt |
+| 6 | 06.04.2027 | Motivation: What is motivation? | [pdf]index.html) | Mata |
+| 7 | 13.04.2027 | Motivation: Extrinsic vs intrinsic motivation | [pdf](index.html)  | Mata |
+| 8 | 20.04.2027 | Motivation: Neural bases | [pdf](index.html)  | Tisdall |
+| 9 | 27.04.2027 | Motivation: Cooperation | [pdf](index.html)   | Theisen |
+| 10 | 04.05.2027 | Motivation: Morality  | [pdf](index.html) | Theisen |
+| 11 | 11.05.2027 | Applications | [pdf](index.html) | Mata |
+| 12 | 18.05.2027 | Wrap-up and Q&A | [pdf](index.html) | Mata |
+| 13 | 08.06.2027 | Exam (DSBG Neubau) |  |  |
+| 14 | 26.07.2027 | Repeat Exam (Kollegienhaus)|  |  |
 :::
 
 *Note*. Slides will be made available shortly before each session.
@@ -64,7 +64,7 @@ By completing the course you can expect to...
 
 # How should you use this website?
 
-This website is designed to help course participants get an overview of the course, including a listing of recommended readings (see below) and the course slides (see table above). A [FAQ](https://adam.unibas.ch/goto_adam_crs_1847406.html) forum is available on ADAM. 
+This website is designed to help course participants get an overview of the course, including a listing of recommended readings (see below) and the course slides (see table above). 
 
 **Recommended Readings**
 
